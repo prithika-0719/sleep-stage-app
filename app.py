@@ -11,7 +11,7 @@ st.set_page_config(page_title="SleepStager", page_icon="😴", layout="wide")
 NAMES = ["Wake", "N1", "N2", "N3", "REM"]
 EPOCH_MIN = 0.5                                   # one epoch = 30 seconds
 HERE = os.path.dirname(os.path.abspath(__file__))
-def P(*a): return os.path.join(HERE, *a)
+def P(*a): return os.path.join(HERE, *[x for x in a if x != "assets"])
 SUFFIX = re.compile(r"_(m(5|15|45|135)|s(15|45))$")
 
 @st.cache_resource
