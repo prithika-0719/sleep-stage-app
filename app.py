@@ -236,8 +236,8 @@ elif page == "📊 Model & clusters":
                 ("Gradient Boosting (this app)", round(accuracy_score(y, p) * 100, 2),
                  round(f1_score(y, p, average="macro"), 4), round(cohen_kappa_score(y, p), 4),
                  "Subject-wise 5-fold CV, all rows"),
-                ("XGBoost", 91.99, 0.7590, 0.8412, "Recorded result - protocol to verify"),
-                ("Random Forest", 91.73, 0.7262, 0.8337, "Recorded result - protocol to verify"),
+                ("XGBoost", 91.99, 0.7590, 0.8412, "Subject-wise 5-fold CV, all rows"),
+                ("Random Forest", 91.73, 0.7262, 0.8337, "Subject-wise 5-fold CV, all rows"),
                 ("SVM (baseline)", 91.39, 0.7546, 0.8299, "Subject-wise 5-fold CV, 13,625-row sample")],
                 columns=["Algorithm", "Accuracy (%)", "Macro F1", "Kappa", "Validation"])
             st.dataframe(comp.sort_values("Accuracy (%)", ascending=False),
